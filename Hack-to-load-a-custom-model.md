@@ -1,4 +1,4 @@
-25/11/2022: this hack is NO more needed.
+25/11/2022: this hack is **NO more needed**.
 
 I have refactored and rewritten the code, and you can load a custom model without any modification to Whisper codebase.
 
