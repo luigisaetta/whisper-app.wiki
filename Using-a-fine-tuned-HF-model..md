@@ -1,7 +1,7 @@
 ## Introduction
 As you can see from the Open AI Github, till now (29/11/2022) they have not provided code to do custom fine-tuning of their model.
 
-But, HuggingFace has integrated Whisper in their Transformers library and therefore it is possible to fine-tune Whisper, as described in the blog post [fine tuning Whisper](https://huggingface.co/blog/fine-tune-whisper).
+But, HuggingFace has integrated Whisper in their Transformers library and therefore it is possible to fine-tune Whisper, as described in the blog post [fine-tuning Whisper](https://huggingface.co/blog/fine-tune-whisper).
 
 What is a little bit more difficult is to load a fine-tuned model in Whisper codebase.
 
